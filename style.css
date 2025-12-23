@@ -367,6 +367,9 @@ footer button{
    .hero_head{
     width: 100%;
    }
+   .hero_head h1{
+    font-size: 35px;
+   }
    .hero_img{
     width: 100%;
    }
