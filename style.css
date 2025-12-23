@@ -1,0 +1,457 @@
+   *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   }
+   
+   /* header section has started  */
+   header{
+    height: 100px;
+    background-color: #F3F8FF;
+    display: flex;
+    padding: 0 90px;
+    align-items: center;
+    justify-content: space-between;
+   }
+   .header_nav ul{ 
+    display: flex;
+    gap: 34px;
+    list-style: none;
+   }
+   .company{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+   }
+
+   .header_nav a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+   }
+   .signin{
+    padding: 5px 12px;
+    background-color: #4335DE;
+    color: white;
+    border-radius: 30px;
+   }
+   .footer_img{
+    display: flex;
+    gap: 10px;
+   }
+   
+
+     /* header section has ended  */
+
+
+     /*  hero section has started */
+
+     .hero{
+        height: 508px;
+        background-color: #F3F8FF;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding-left: 100px;
+     }
+     .hero_head{
+        width: 35%;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+     }
+     .hero_head h1{
+      font-size: 45px;
+      color: #02033B;
+     }
+     .hero_img{
+        background: url(images/header_and_hero/home-header-2.png.png);
+        width: 50%;
+     }
+     .mobile_div{
+        border-left: 10px solid #4335DE;
+        border-top: 10px solid #4335DE;
+     }
+     .hero_btn{
+      display: flex;
+      justify-content: space-between;
+     }
+     .iphone button{
+      background-color: #FFC247;
+      padding: 6px 15px;
+      border-radius: 19px;
+     }
+     .android button{
+        padding: 6px 15px;
+      border-radius: 19px;
+     }
+
+ /* hero section has ended */
+
+ /* iphone and android users section has started */
+ .users{
+   height: 502px;
+   background-color: #fbb62c;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-evenly;
+   padding: 0 40px;
+ }
+ .users_title{
+   width: 35%;
+ }
+ .users_parent{
+   display: flex;
+   justify-content: space-around;
+ }
+ .users_child{
+   width: 20%;
+   height: 200px;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   background-color: white;
+   border-radius: 20px;
+   padding: 9px;
+ }
+ .user_logos{
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+ }
+ .security{
+   display: flex;
+   height: 400px;
+   align-items: center;
+   justify-content: space-evenly;
+ }
+ .security_head{
+   width: 27%;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+ }
+ .security_img img{
+   width: 300px;
+ }
+ .security_button{
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+ }
+ .spyware{
+  height: 800px;
+  background-color: #E7EFFA;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+ }
+ .spyware_title_img{
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 50px;
+ }
+ .spyware_title h2{
+  font-size: 30px;
+  text-align: center;
+ }
+ .spyware_parent{
+  background-color: white;
+  padding: 30px 15px;
+  height: 600px;
+  display: grid;
+  grid-template-columns: repeat(3 , 1fr);
+  gap: 10px;
+ }
+ .spyware_child{
+text-align: center;
+display: flex;
+flex-direction: column;
+gap: 10px;
+align-items: center;
+ }
+.spyware_child img{
+  width: 77px;
+ }
+ .spyware_btn{
+  display: flex;
+  gap: 30px;
+  border: 1px solid;
+
+ }
+ .iphone{
+  width: fit-content;
+ }
+ .card{
+  height: 240px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+ }
+ .story{
+  width: 30%;
+  background-color: #fbb62c;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  padding: 20px;
+  gap: 17px;
+ }
+ .about_us button{
+  padding: 8px;
+  background-color: #4335DE;
+  color: white;
+  border-radius: 20px;
+  border: none;
+ }
+ .help{
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+ }
+ .help button{
+  padding: 8px 14px;
+  border-radius: 20px;
+  background-color: transparent;
+  border: 1px solid;
+ }
+ .phone{
+  height: 250px;
+  background-color: #4B48E5;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+  .phone_head h2{
+    font-size: 30px;
+  }
+ .phone_head{
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  text-align: center;
+ }
+
+ .insights{
+  height: 600px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: column;
+  background-color: #F3F8FF;
+ }
+ .insights_child{
+  width: 26%;
+  height: 350px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+
+  border-radius: 20px;
+ }
+ .insights_parents{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+ }
+.insights_child img{
+  border-radius: 20px;
+}
+.insights_child p , h3{
+  width: 60%;
+}
+footer{
+  height: 400px;
+  background-color: #02033B;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+}
+.scan{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+footer a{
+  color: white;
+}
+.certo{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 30%;
+}
+.footer_para{
+  display: flex;
+  flex-direction: column;
+  font-weight: bolder;
+  gap: 20px;
+  color: #fbb62c;
+}
+.footer_card{
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #fbb62c;
+  color: black;
+  padding: 20px;
+  border-radius: 20px;
+}
+.footer_inp{
+  display: flex;
+}
+input{
+  padding: 10px;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  width: 230px;
+  border: none;
+}
+footer button{
+  padding: 10px;
+  background-color: #02033B;
+  color: white;
+}
+.int{
+  height: 70px;
+  background-color: #02033B;
+  color: white;
+  text-align: center;
+}
+.footer_flex{
+  display: flex;
+  width: 50%;
+  justify-content: space-around;
+}
+
+@media screen and (max-width:600px) {
+  header{
+    padding: 0 30px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+  .header_nav ul{
+    gap: 8px;
+    justify-content: space-between;
+  }
+   .hero{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding: 0 30px;
+    gap: 10px;
+   }
+   .hero_head{
+    width: 100%;
+   }
+   .hero_img{
+    width: 100%;
+   }
+   .users{
+    height: auto;
+   }
+   .users_title{
+    width: 90%;
+   }
+   .user_logos{
+    display: none;
+   }
+   .users_parent{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+   }
+   .users_child{
+    width: 100%;
+   }
+   .security{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+   }
+   .security_head{
+    width: 90%;
+   }
+
+   .spyware{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+   }
+   .spyware_title_img{
+    width: 90%;
+   }
+   .spyware_parent{
+    height: auto;
+   }
+   .card{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+   }
+   .story{
+    width: 80%;
+   }
+   
+   .help{
+    width: 80%;
+   }
+   .phone_head{
+    width: 80%;
+   }
+   .insights{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+   }
+   .insights_parents{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   }
+   .insights_child{
+    width: 70%;
+    
+   }
+   footer{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+   }
+   .footer_flex{
+    width: 100%;
+   }
+   .scan{
+    width: 50%;
+   }
+   .certo{
+    width: 30%;
+   }
+   .footer_card{
+    width: 90%;
+   }
+}
